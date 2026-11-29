@@ -227,7 +227,7 @@ export function importProjectFromJson(jsonString: string): { success: boolean; p
     const data = JSON.parse(jsonString);
 
     if (!data || typeof data !== 'object') {
-      return { success: false, error: 'Файл не содержит валидный JSON объект' };
+      return { success: false, error: 'Файл не содержит проект IDEF0 Studio' };
     }
 
     if (!data.id || !data.name || !Array.isArray(data.diagrams)) {
@@ -266,7 +266,7 @@ export function importProjectFromJson(jsonString: string): { success: boolean; p
     }
 
     return { success: true, project: data as Project };
-  } catch (err: unknown) {
-    return { success: false, error: `Ошибка синтаксического анализа JSON: ${err instanceof Error ? err.message : String(err)}` };
+  } catch {
+    return { success: false, error: 'Не удалось прочитать файл проекта. Проверьте, что он сохранён полностью.' };
   }
 }
