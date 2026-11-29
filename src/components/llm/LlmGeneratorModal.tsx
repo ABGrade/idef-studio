@@ -24,6 +24,7 @@ import { Project } from '../../types/idef0';
 import { assembleMainPy } from '../../core/llm/client';
 import { buildPipelineTree, PipelineTreeNode } from './pipelineTree';
 import { useLlmGeneration } from './useLlmGeneration';
+import { PythonRunPanel } from './PythonRunPanel';
 
 interface LlmGeneratorModalProps {
   project: Project;
@@ -445,7 +446,10 @@ const LlmGeneratorModal: React.FC<LlmGeneratorModalProps> = ({
 
                 {/* Right: Selected Block Panel */}
                 <div
+                  data-testid="llm-block-panel"
                   style={{
+                    minHeight: 0,
+                    minWidth: 0,
                     background: '#ffffff',
                     border: '1px solid #e2e8f0',
                     borderRadius: '8px',
@@ -605,8 +609,12 @@ const LlmGeneratorModal: React.FC<LlmGeneratorModalProps> = ({
                         </div>
                       </div>
 
+                      {selectedTask.generatedCode && !isGenerating && (
+                        <PythonRunPanel key={selectedTask.id} task={selectedTask} tasks={tasks} />
+                      )}
+
                       {/* Code Area */}
-                      <div style={{ flex: 1, minHeight: 0, display: 'flex', flexDirection: 'column' }}>
+                      <div style={{ flex: '1 0 auto', minWidth: 0, display: 'flex', flexDirection: 'column' }}>
                         {selectedTask.generatedCode ? (
                           <pre
                             style={{
@@ -615,7 +623,7 @@ const LlmGeneratorModal: React.FC<LlmGeneratorModalProps> = ({
                               color: '#f8fafc',
                               padding: '12px',
                               borderRadius: '6px',
-                              overflow: 'auto',
+                              overflowX: 'auto',
                               fontFamily: 'Consolas, Monaco, "Courier New", monospace',
                               fontSize: '12px',
                               lineHeight: '1.4',
@@ -661,7 +669,7 @@ const LlmGeneratorModal: React.FC<LlmGeneratorModalProps> = ({
 
           {/* TAB 2: MAIN.PY */}
           {activeTab === 'mainpy' && (
-            <div style={{ display: 'flex', flexDirection: 'column', gap: '10px', flex: 1, minHeight: 0 }}>
+            <div style={{ display: 'flex', flexDirection: 'column', gap: '10px', flex: 1, minHeight: 0, overflowY: 'auto' }}>
               <div
                 style={{
                   display: 'flex',
@@ -728,14 +736,18 @@ const LlmGeneratorModal: React.FC<LlmGeneratorModalProps> = ({
                 </div>
               </div>
 
+              {mainPyCode && !isGenerating && (
+                <PythonRunPanel mainPyCode={mainPyCode} />
+              )}
+
               <pre
                 style={{
-                  flex: 1,
+                  flex: '1 0 auto',
                   backgroundColor: '#0f172a',
                   color: '#e2e8f0',
                   padding: '14px',
                   borderRadius: '6px',
-                  overflow: 'auto',
+                  overflowX: 'auto',
                   fontFamily: 'Consolas, Monaco, "Courier New", monospace',
                   fontSize: '12px',
                   lineHeight: '1.5',
