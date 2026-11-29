@@ -104,7 +104,7 @@ export const Header: React.FC<HeaderProps> = ({
     await saveFileNativeOrBrowser(
       `${project.name || 'idef0-project'}.json`,
       new Blob([json], { type: 'application/json' }),
-      [{ name: 'JSON Project', extensions: ['json'] }]
+      [{ name: 'Проект IDEF0 Studio', extensions: ['json'] }]
     );
   };
 
@@ -174,7 +174,7 @@ export const Header: React.FC<HeaderProps> = ({
           onClick={async () => {
             if (isTauriRuntime()) {
               const opened = await openProjectFileNative([
-                { name: 'IDEF0 Project (JSON / Ramus RSF)', extensions: ['json', 'rsf'] },
+                { name: 'Проекты IDEF0 Studio и Ramus', extensions: ['json', 'rsf'] },
               ]);
               if (opened) {
                 if (opened.bytes) {
@@ -197,7 +197,7 @@ export const Header: React.FC<HeaderProps> = ({
             }
             fileInputRef.current?.click();
           }}
-          title="Открыть проект (JSON / Ramus .rsf)"
+          title="Открыть проект IDEF0 Studio или Ramus"
           data-testid="btn-open"
         >
           <FolderOpen size={16} />
@@ -205,7 +205,7 @@ export const Header: React.FC<HeaderProps> = ({
         <button
           className="btn-icon"
           onClick={handleSave}
-          title="Сохранить проект в JSON"
+          title="Сохранить проект"
           data-testid="btn-save"
         >
           <Save size={16} />
