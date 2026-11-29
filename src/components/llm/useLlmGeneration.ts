@@ -7,6 +7,7 @@ import {
   generateAndVerifyFunctionInChat,
   initConversationHistory,
 } from '../../core/llm/client';
+import { createPythonAstChecker, PythonAstError } from '../../core/llm/pythonAst';
 import { saveFileNativeOrBrowser } from '../../core/filePlatform';
 
 const LLM_STORAGE_KEY = 'idef0_llm_config_v1';
@@ -41,6 +42,8 @@ export function useLlmGeneration(project: Project) {
   const [isGenerating, setIsGenerating] = useState(false);
   const [copied, setCopied] = useState(false);
   const [mainPyCode, setMainPyCode] = useState<string>('');
+  const [astError, setAstError] = useState('');
+  const [mainPyAst, setMainPyAst] = useState<string | null>(null);
   const abortControllerRef = useRef<AbortController | null>(null);
 
   const handleConfigChange = (field: keyof LlmConfig, value: string | number) => {
@@ -58,7 +61,11 @@ export function useLlmGeneration(project: Project) {
       return;
     }
 
+    if (abortControllerRef.current) return;
     setIsGenerating(true);
+    setAstError('');
+    setMainPyCode('');
+    setMainPyAst(null);
     const controller = new AbortController();
     abortControllerRef.current = controller;
 
@@ -67,13 +74,18 @@ export function useLlmGeneration(project: Project) {
       status: 'pending',
       generatedCode: undefined,
       error: undefined,
+      astIssues: undefined,
       verificationStatus: undefined,
       verificationNotes: undefined,
       repairAttempts: undefined,
     }));
     setTasks([...updatedTasks]);
 
+    let ast: ReturnType<typeof createPythonAstChecker> | undefined;
     try {
+      const checker = createPythonAstChecker(controller.signal);
+      ast = checker;
+      await checker.check({ code: '' });
       const chatHistory = initConversationHistory(config, updatedTasks, project.name);
 
       for (let i = 0; i < updatedTasks.length; i++) {
@@ -85,16 +97,28 @@ export function useLlmGeneration(project: Project) {
         setTasks([...updatedTasks]);
 
         try {
+          let astIssues: string[] | undefined;
           const result = await generateAndVerifyFunctionInChat(
             config,
             task,
             i,
             updatedTasks.length,
             chatHistory,
-            controller.signal
+            controller.signal,
+            undefined,
+            async (code, block) => {
+              const check = await checker.check({
+                code,
+                functionName: block.functionName,
+                childFunctionNames: block.isLeaf ? [] : block.childFunctionNames ?? [],
+              });
+              astIssues = check.issues;
+              return check;
+            }
           );
           task.status = 'completed';
           task.generatedCode = result.code;
+          task.astIssues = astIssues;
           task.verificationStatus = result.verified ? 'verified' : 'warning';
           task.verificationNotes = result.issues;
           task.repairAttempts = result.repairAttempts;
@@ -105,13 +129,27 @@ export function useLlmGeneration(project: Project) {
           }
           task.status = 'error';
           task.error = err instanceof Error ? err.message : 'Ошибка генерации';
+          if (err instanceof PythonAstError) {
+            setTasks([...updatedTasks]);
+            throw err;
+          }
         }
 
         setTasks([...updatedTasks]);
       }
 
-      setMainPyCode(assembleMainPy(updatedTasks, project.name));
+      setTasks([...updatedTasks]);
+      const mainPy = assembleMainPy(updatedTasks, project.name);
+      setMainPyCode(mainPy);
+      if (controller.signal.aborted) return;
+      const result = await checker.check({ code: mainPy });
+      setMainPyAst(result.passed ? '' : result.issues.join(' · '));
+    } catch (error) {
+      if (!controller.signal.aborted) {
+        setAstError(error instanceof Error ? error.message : String(error));
+      }
     } finally {
+      ast?.close();
       setIsGenerating(false);
       abortControllerRef.current = null;
     }
@@ -121,7 +159,6 @@ export function useLlmGeneration(project: Project) {
     if (abortControllerRef.current) {
       abortControllerRef.current.abort();
     }
-    setIsGenerating(false);
   };
 
   const handleDownloadMainPy = async () => {
@@ -154,6 +191,8 @@ export function useLlmGeneration(project: Project) {
     isGenerating,
     copied,
     mainPyCode,
+    mainPyAst,
+    astError,
     handleConfigChange,
     resetConfig,
     handleStartGeneration,

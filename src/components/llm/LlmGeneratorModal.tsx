@@ -46,6 +46,8 @@ const LlmGeneratorModal: React.FC<LlmGeneratorModalProps> = ({
     isGenerating,
     copied,
     mainPyCode,
+    mainPyAst,
+    astError,
     handleConfigChange,
     resetConfig,
     handleStartGeneration,
@@ -270,7 +272,7 @@ const LlmGeneratorModal: React.FC<LlmGeneratorModalProps> = ({
             }}
           >
             <Code2 size={15} />
-            main.py {mainPyCode && <Check size={13} style={{ color: '#16a34a' }} />}
+            main.py {mainPyAst === '' && <Check size={13} style={{ color: '#16a34a' }} />}
           </button>
 
           <button
@@ -419,6 +421,8 @@ const LlmGeneratorModal: React.FC<LlmGeneratorModalProps> = ({
                 </div>
               </div>
 
+              {astError && <div role="alert">Ошибка AST-проверки: {astError}</div>}
+
               {/* Two Column Layout: Tree View (Left) & Inspector/Code View (Right) */}
               <div style={{ display: 'grid', gridTemplateColumns: '320px 1fr', gap: '12px', flex: 1, minHeight: 0 }}>
                 {/* Left: Tree */}
@@ -505,6 +509,9 @@ const LlmGeneratorModal: React.FC<LlmGeneratorModalProps> = ({
                           {selectedTask.verificationStatus === 'warning' && (
                             <span
                               data-testid="llm-warning-badge"
+                              className="llm-warning-badge"
+                              tabIndex={0}
+                              aria-describedby="llm-warning-details"
                               style={{
                                 fontSize: '11px',
                                 fontWeight: 600,
@@ -513,9 +520,16 @@ const LlmGeneratorModal: React.FC<LlmGeneratorModalProps> = ({
                                 padding: '2px 7px',
                                 borderRadius: '4px',
                               }}
-                              title={(selectedTask.verificationNotes || []).join('; ')}
                             >
                               ⚠ Есть замечания
+                              <span id="llm-warning-details" role="tooltip" className="llm-warning-details">
+                                <strong>{selectedTask.astIssues?.length ? 'AST-проверка' : 'LLM-верификация'}</strong>
+                                <span>
+                                  {selectedTask.verificationNotes?.length
+                                    ? selectedTask.verificationNotes.join('\n')
+                                    : 'Подробности отсутствуют.'}
+                                </span>
+                              </span>
                             </span>
                           )}
                         </div>
@@ -663,6 +677,12 @@ const LlmGeneratorModal: React.FC<LlmGeneratorModalProps> = ({
                 <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
                   <Code2 size={16} style={{ color: '#4f46e5' }} />
                   <strong style={{ fontSize: '13px', color: '#1e293b' }}>main.py</strong>
+                  {mainPyCode && mainPyAst === null && !isGenerating && (
+                    <span role="status">AST-проверка файла не завершена</span>
+                  )}
+                  {mainPyAst !== null && (
+                    <span role="status">{mainPyAst ? `Ошибка разбора Python: ${mainPyAst}` : 'AST-проверка прошла'}</span>
+                  )}
                 </div>
 
                 <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
