@@ -1,7 +1,7 @@
 {
   "id": "proj-rsf-1795616071054",
   "name": "Сходить с другом в кино",
-  "description": "Импортировано из Ramus (рк__1.rsf)",
+  "description": "Импортировано из Ramus (рк__1.rsf). Демонстрационные связи добавлены по описаниям функций.",
   "diagrams": [
     {
       "id": "diag-rsf-3",
@@ -20,7 +20,160 @@
           "decompDiagramId": "diag-rsf-4"
         }
       ],
-      "arrows": [],
+      "arrows": [
+        {
+          "id": "flow-example-diag-rsf-3-1",
+          "label": "Намерение посмотреть фильм",
+          "source": {
+            "type": "border",
+            "side": "left",
+            "point": {
+              "x": 30,
+              "y": 406
+            }
+          },
+          "target": {
+            "type": "block",
+            "id": "block-rsf-4",
+            "side": "left",
+            "point": {
+              "x": 721,
+              "y": 406
+            }
+          },
+          "role": "input",
+          "points": [
+            {
+              "x": 30,
+              "y": 406
+            },
+            {
+              "x": 721,
+              "y": 406
+            }
+          ],
+          "pinned": true,
+          "pathMode": "pinned",
+          "labelPos": {
+            "x": 41,
+            "y": 398
+          }
+        },
+        {
+          "id": "flow-example-diag-rsf-3-2",
+          "label": "Договорённость о походе",
+          "source": {
+            "type": "border",
+            "side": "top",
+            "point": {
+              "x": 788,
+              "y": 40
+            }
+          },
+          "target": {
+            "type": "block",
+            "id": "block-rsf-4",
+            "side": "top",
+            "point": {
+              "x": 788,
+              "y": 360
+            }
+          },
+          "role": "control",
+          "points": [
+            {
+              "x": 788,
+              "y": 40
+            },
+            {
+              "x": 788,
+              "y": 360
+            }
+          ],
+          "pinned": true,
+          "pathMode": "pinned",
+          "labelPos": {
+            "x": 623,
+            "y": 58
+          }
+        },
+        {
+          "id": "flow-example-diag-rsf-3-3",
+          "label": "Друзья",
+          "source": {
+            "type": "border",
+            "side": "bottom",
+            "point": {
+              "x": 788,
+              "y": 865
+            }
+          },
+          "target": {
+            "type": "block",
+            "id": "block-rsf-4",
+            "side": "bottom",
+            "point": {
+              "x": 788,
+              "y": 452
+            }
+          },
+          "role": "mechanism",
+          "points": [
+            {
+              "x": 788,
+              "y": 865
+            },
+            {
+              "x": 788,
+              "y": 452
+            }
+          ],
+          "pinned": true,
+          "pathMode": "pinned",
+          "labelPos": {
+            "x": 738,
+            "y": 470
+          }
+        },
+        {
+          "id": "flow-example-diag-rsf-3-4",
+          "label": "Завершённый поход в кино",
+          "source": {
+            "type": "block",
+            "id": "block-rsf-4",
+            "side": "right",
+            "point": {
+              "x": 854,
+              "y": 406
+            }
+          },
+          "target": {
+            "type": "border",
+            "side": "right",
+            "point": {
+              "x": 1580,
+              "y": 406
+            }
+          },
+          "role": "output",
+          "points": [
+            {
+              "x": 854,
+              "y": 406
+            },
+            {
+              "x": 1580,
+              "y": 406
+            }
+          ],
+          "pinned": true,
+          "pathMode": "pinned",
+          "labelPos": {
+            "x": 865,
+            "y": 398
+          }
+        }
+      ],
       "junctions": []
     },
     {
@@ -70,7 +223,348 @@
           "decompDiagramId": null
         }
       ],
-      "arrows": [],
+      "arrows": [
+        {
+          "id": "flow-example-diag-rsf-4-1",
+          "label": "Намерение посмотреть фильм",
+          "source": {
+            "type": "border",
+            "side": "left",
+            "point": {
+              "x": 30,
+              "y": 227
+            }
+          },
+          "target": {
+            "type": "block",
+            "id": "block-rsf-29",
+            "side": "left",
+            "point": {
+              "x": 188,
+              "y": 227
+            }
+          },
+          "role": "input",
+          "points": [
+            {
+              "x": 30,
+              "y": 227
+            },
+            {
+              "x": 188,
+              "y": 227
+            }
+          ],
+          "pinned": true,
+          "pathMode": "pinned",
+          "labelPos": {
+            "x": 41,
+            "y": 219
+          }
+        },
+        {
+          "id": "flow-example-diag-rsf-4-2",
+          "label": "Договорённость о походе",
+          "source": {
+            "type": "border",
+            "side": "top",
+            "point": {
+              "x": 613,
+              "y": 40
+            }
+          },
+          "target": {
+            "type": "block",
+            "id": "block-rsf-30",
+            "side": "top",
+            "point": {
+              "x": 613,
+              "y": 315
+            }
+          },
+          "role": "control",
+          "points": [
+            {
+              "x": 613,
+              "y": 40
+            },
+            {
+              "x": 613,
+              "y": 315
+            }
+          ],
+          "pinned": true,
+          "pathMode": "pinned",
+          "labelPos": {
+            "x": 448,
+            "y": 58
+          }
+        },
+        {
+          "id": "flow-example-diag-rsf-4-3",
+          "label": "Друзья",
+          "source": {
+            "type": "border",
+            "side": "bottom",
+            "point": {
+              "x": 1328,
+              "y": 865
+            }
+          },
+          "target": {
+            "type": "block",
+            "id": "block-rsf-32",
+            "side": "bottom",
+            "point": {
+              "x": 1328,
+              "y": 671
+            }
+          },
+          "role": "mechanism",
+          "points": [
+            {
+              "x": 1328,
+              "y": 865
+            },
+            {
+              "x": 1328,
+              "y": 671
+            }
+          ],
+          "pinned": true,
+          "pathMode": "pinned",
+          "labelPos": {
+            "x": 1278,
+            "y": 689
+          }
+        },
+        {
+          "id": "flow-example-diag-rsf-4-4",
+          "label": "Завершённый поход в кино",
+          "source": {
+            "type": "block",
+            "id": "block-rsf-32",
+            "side": "right",
+            "point": {
+              "x": 1394,
+              "y": 626
+            }
+          },
+          "target": {
+            "type": "border",
+            "side": "right",
+            "point": {
+              "x": 1580,
+              "y": 626
+            }
+          },
+          "role": "output",
+          "points": [
+            {
+              "x": 1394,
+              "y": 626
+            },
+            {
+              "x": 1580,
+              "y": 626
+            }
+          ],
+          "pinned": true,
+          "pathMode": "pinned",
+          "labelPos": {
+            "x": 1405,
+            "y": 618
+          }
+        },
+        {
+          "id": "flow-example-diag-rsf-4-5",
+          "label": "Билеты",
+          "source": {
+            "type": "block",
+            "id": "block-rsf-29",
+            "side": "right",
+            "point": {
+              "x": 321,
+              "y": 227
+            }
+          },
+          "target": {
+            "type": "block",
+            "id": "block-rsf-30",
+            "side": "left",
+            "point": {
+              "x": 546,
+              "y": 360
+            }
+          },
+          "role": "input",
+          "points": [
+            {
+              "x": 321,
+              "y": 227
+            },
+            {
+              "x": 533,
+              "y": 227
+            },
+            {
+              "x": 533,
+              "y": 360
+            },
+            {
+              "x": 546,
+              "y": 360
+            }
+          ],
+          "pinned": true,
+          "pathMode": "pinned",
+          "labelPos": {
+            "x": 483,
+            "y": 221
+          }
+        },
+        {
+          "id": "flow-example-diag-rsf-4-6",
+          "label": "Друзья в кинотеатре",
+          "source": {
+            "type": "block",
+            "id": "block-rsf-30",
+            "side": "right",
+            "point": {
+              "x": 679,
+              "y": 360
+            }
+          },
+          "target": {
+            "type": "block",
+            "id": "block-rsf-31",
+            "side": "left",
+            "point": {
+              "x": 903,
+              "y": 509
+            }
+          },
+          "role": "input",
+          "points": [
+            {
+              "x": 679,
+              "y": 360
+            },
+            {
+              "x": 890,
+              "y": 360
+            },
+            {
+              "x": 890,
+              "y": 509
+            },
+            {
+              "x": 903,
+              "y": 509
+            }
+          ],
+          "pinned": true,
+          "pathMode": "pinned",
+          "labelPos": {
+            "x": 752,
+            "y": 354
+          }
+        },
+        {
+          "id": "flow-example-diag-rsf-4-7",
+          "label": "Просмотренный фильм",
+          "source": {
+            "type": "block",
+            "id": "block-rsf-31",
+            "side": "right",
+            "point": {
+              "x": 1036,
+              "y": 493
+            }
+          },
+          "target": {
+            "type": "block",
+            "id": "block-rsf-32",
+            "side": "left",
+            "point": {
+              "x": 1261,
+              "y": 626
+            }
+          },
+          "role": "input",
+          "points": [
+            {
+              "x": 1036,
+              "y": 493
+            },
+            {
+              "x": 1248,
+              "y": 493
+            },
+            {
+              "x": 1248,
+              "y": 626
+            },
+            {
+              "x": 1261,
+              "y": 626
+            }
+          ],
+          "pinned": true,
+          "pathMode": "pinned",
+          "labelPos": {
+            "x": 1110,
+            "y": 487
+          }
+        },
+        {
+          "id": "flow-example-diag-rsf-4-8",
+          "label": "Билеты для входа",
+          "source": {
+            "type": "block",
+            "id": "block-rsf-29",
+            "side": "right",
+            "point": {
+              "x": 321,
+              "y": 243
+            }
+          },
+          "target": {
+            "type": "block",
+            "id": "block-rsf-31",
+            "side": "left",
+            "point": {
+              "x": 903,
+              "y": 493
+            }
+          },
+          "role": "input",
+          "points": [
+            {
+              "x": 321,
+              "y": 243
+            },
+            {
+              "x": 480,
+              "y": 243
+            },
+            {
+              "x": 480,
+              "y": 493
+            },
+            {
+              "x": 903,
+              "y": 493
+            }
+          ],
+          "pinned": true,
+          "pathMode": "pinned",
+          "labelPos": {
+            "x": 362,
+            "y": 237
+          }
+        }
+      ],
       "junctions": []
     },
     {
@@ -120,7 +614,301 @@
           "decompDiagramId": null
         }
       ],
-      "arrows": [],
+      "arrows": [
+        {
+          "id": "flow-example-diag-rsf-29-1",
+          "label": "Намерение посмотреть фильм",
+          "source": {
+            "type": "border",
+            "side": "left",
+            "point": {
+              "x": 30,
+              "y": 227
+            }
+          },
+          "target": {
+            "type": "block",
+            "id": "block-rsf-66",
+            "side": "left",
+            "point": {
+              "x": 188,
+              "y": 227
+            }
+          },
+          "role": "input",
+          "points": [
+            {
+              "x": 30,
+              "y": 227
+            },
+            {
+              "x": 188,
+              "y": 227
+            }
+          ],
+          "pinned": true,
+          "pathMode": "pinned",
+          "labelPos": {
+            "x": 41,
+            "y": 219
+          }
+        },
+        {
+          "id": "flow-example-diag-rsf-29-2",
+          "label": "Расписание сеансов",
+          "source": {
+            "type": "border",
+            "side": "top",
+            "point": {
+              "x": 613,
+              "y": 40
+            }
+          },
+          "target": {
+            "type": "block",
+            "id": "block-rsf-67",
+            "side": "top",
+            "point": {
+              "x": 613,
+              "y": 315
+            }
+          },
+          "role": "control",
+          "points": [
+            {
+              "x": 613,
+              "y": 40
+            },
+            {
+              "x": 613,
+              "y": 315
+            }
+          ],
+          "pinned": true,
+          "pathMode": "pinned",
+          "labelPos": {
+            "x": 482,
+            "y": 58
+          }
+        },
+        {
+          "id": "flow-example-diag-rsf-29-3",
+          "label": "Покупатель и касса",
+          "source": {
+            "type": "border",
+            "side": "bottom",
+            "point": {
+              "x": 1328,
+              "y": 865
+            }
+          },
+          "target": {
+            "type": "block",
+            "id": "block-rsf-69",
+            "side": "bottom",
+            "point": {
+              "x": 1328,
+              "y": 671
+            }
+          },
+          "role": "mechanism",
+          "points": [
+            {
+              "x": 1328,
+              "y": 865
+            },
+            {
+              "x": 1328,
+              "y": 671
+            }
+          ],
+          "pinned": true,
+          "pathMode": "pinned",
+          "labelPos": {
+            "x": 1197,
+            "y": 689
+          }
+        },
+        {
+          "id": "flow-example-diag-rsf-29-4",
+          "label": "Билеты",
+          "source": {
+            "type": "block",
+            "id": "block-rsf-69",
+            "side": "right",
+            "point": {
+              "x": 1394,
+              "y": 626
+            }
+          },
+          "target": {
+            "type": "border",
+            "side": "right",
+            "point": {
+              "x": 1580,
+              "y": 626
+            }
+          },
+          "role": "output",
+          "points": [
+            {
+              "x": 1394,
+              "y": 626
+            },
+            {
+              "x": 1580,
+              "y": 626
+            }
+          ],
+          "pinned": true,
+          "pathMode": "pinned",
+          "labelPos": {
+            "x": 1405,
+            "y": 618
+          }
+        },
+        {
+          "id": "flow-example-diag-rsf-29-5",
+          "label": "Кинотеатр",
+          "source": {
+            "type": "block",
+            "id": "block-rsf-66",
+            "side": "right",
+            "point": {
+              "x": 321,
+              "y": 227
+            }
+          },
+          "target": {
+            "type": "block",
+            "id": "block-rsf-67",
+            "side": "left",
+            "point": {
+              "x": 546,
+              "y": 360
+            }
+          },
+          "role": "input",
+          "points": [
+            {
+              "x": 321,
+              "y": 227
+            },
+            {
+              "x": 533,
+              "y": 227
+            },
+            {
+              "x": 533,
+              "y": 360
+            },
+            {
+              "x": 546,
+              "y": 360
+            }
+          ],
+          "pinned": true,
+          "pathMode": "pinned",
+          "labelPos": {
+            "x": 463,
+            "y": 221
+          }
+        },
+        {
+          "id": "flow-example-diag-rsf-29-6",
+          "label": "Подходящие сеансы фильма",
+          "source": {
+            "type": "block",
+            "id": "block-rsf-67",
+            "side": "right",
+            "point": {
+              "x": 679,
+              "y": 360
+            }
+          },
+          "target": {
+            "type": "block",
+            "id": "block-rsf-68",
+            "side": "left",
+            "point": {
+              "x": 903,
+              "y": 493
+            }
+          },
+          "role": "input",
+          "points": [
+            {
+              "x": 679,
+              "y": 360
+            },
+            {
+              "x": 890,
+              "y": 360
+            },
+            {
+              "x": 890,
+              "y": 493
+            },
+            {
+              "x": 903,
+              "y": 493
+            }
+          ],
+          "pinned": true,
+          "pathMode": "pinned",
+          "labelPos": {
+            "x": 718,
+            "y": 354
+          }
+        },
+        {
+          "id": "flow-example-diag-rsf-29-7",
+          "label": "Выбранный сеанс",
+          "source": {
+            "type": "block",
+            "id": "block-rsf-68",
+            "side": "right",
+            "point": {
+              "x": 1036,
+              "y": 493
+            }
+          },
+          "target": {
+            "type": "block",
+            "id": "block-rsf-69",
+            "side": "left",
+            "point": {
+              "x": 1261,
+              "y": 626
+            }
+          },
+          "role": "input",
+          "points": [
+            {
+              "x": 1036,
+              "y": 493
+            },
+            {
+              "x": 1248,
+              "y": 493
+            },
+            {
+              "x": 1248,
+              "y": 626
+            },
+            {
+              "x": 1261,
+              "y": 626
+            }
+          ],
+          "pinned": true,
+          "pathMode": "pinned",
+          "labelPos": {
+            "x": 1137,
+            "y": 487
+          }
+        }
+      ],
       "junctions": []
     },
     {
@@ -170,7 +958,348 @@
           "decompDiagramId": null
         }
       ],
-      "arrows": [],
+      "arrows": [
+        {
+          "id": "flow-example-diag-rsf-31-1",
+          "label": "Друзья в кинотеатре",
+          "source": {
+            "type": "border",
+            "side": "left",
+            "point": {
+              "x": 30,
+              "y": 227
+            }
+          },
+          "target": {
+            "type": "block",
+            "id": "block-rsf-121",
+            "side": "left",
+            "point": {
+              "x": 188,
+              "y": 227
+            }
+          },
+          "role": "input",
+          "points": [
+            {
+              "x": 30,
+              "y": 227
+            },
+            {
+              "x": 188,
+              "y": 227
+            }
+          ],
+          "pinned": true,
+          "pathMode": "pinned",
+          "labelPos": {
+            "x": 41,
+            "y": 219
+          }
+        },
+        {
+          "id": "flow-example-diag-rsf-31-2",
+          "label": "Правила кинотеатра",
+          "source": {
+            "type": "border",
+            "side": "top",
+            "point": {
+              "x": 613,
+              "y": 40
+            }
+          },
+          "target": {
+            "type": "block",
+            "id": "block-rsf-122",
+            "side": "top",
+            "point": {
+              "x": 613,
+              "y": 315
+            }
+          },
+          "role": "control",
+          "points": [
+            {
+              "x": 613,
+              "y": 40
+            },
+            {
+              "x": 613,
+              "y": 315
+            }
+          ],
+          "pinned": true,
+          "pathMode": "pinned",
+          "labelPos": {
+            "x": 482,
+            "y": 58
+          }
+        },
+        {
+          "id": "flow-example-diag-rsf-31-3",
+          "label": "Зрители и персонал",
+          "source": {
+            "type": "border",
+            "side": "bottom",
+            "point": {
+              "x": 1328,
+              "y": 865
+            }
+          },
+          "target": {
+            "type": "block",
+            "id": "block-rsf-124",
+            "side": "bottom",
+            "point": {
+              "x": 1328,
+              "y": 671
+            }
+          },
+          "role": "mechanism",
+          "points": [
+            {
+              "x": 1328,
+              "y": 865
+            },
+            {
+              "x": 1328,
+              "y": 671
+            }
+          ],
+          "pinned": true,
+          "pathMode": "pinned",
+          "labelPos": {
+            "x": 1197,
+            "y": 689
+          }
+        },
+        {
+          "id": "flow-example-diag-rsf-31-4",
+          "label": "Просмотренный фильм",
+          "source": {
+            "type": "block",
+            "id": "block-rsf-124",
+            "side": "right",
+            "point": {
+              "x": 1394,
+              "y": 626
+            }
+          },
+          "target": {
+            "type": "border",
+            "side": "right",
+            "point": {
+              "x": 1580,
+              "y": 626
+            }
+          },
+          "role": "output",
+          "points": [
+            {
+              "x": 1394,
+              "y": 626
+            },
+            {
+              "x": 1580,
+              "y": 626
+            }
+          ],
+          "pinned": true,
+          "pathMode": "pinned",
+          "labelPos": {
+            "x": 1405,
+            "y": 618
+          }
+        },
+        {
+          "id": "flow-example-diag-rsf-31-5",
+          "label": "Зрители у входа в зал",
+          "source": {
+            "type": "block",
+            "id": "block-rsf-121",
+            "side": "right",
+            "point": {
+              "x": 321,
+              "y": 227
+            }
+          },
+          "target": {
+            "type": "block",
+            "id": "block-rsf-122",
+            "side": "left",
+            "point": {
+              "x": 546,
+              "y": 360
+            }
+          },
+          "role": "input",
+          "points": [
+            {
+              "x": 321,
+              "y": 227
+            },
+            {
+              "x": 533,
+              "y": 227
+            },
+            {
+              "x": 533,
+              "y": 360
+            },
+            {
+              "x": 546,
+              "y": 360
+            }
+          ],
+          "pinned": true,
+          "pathMode": "pinned",
+          "labelPos": {
+            "x": 381,
+            "y": 221
+          }
+        },
+        {
+          "id": "flow-example-diag-rsf-31-6",
+          "label": "Допуск в зал",
+          "source": {
+            "type": "block",
+            "id": "block-rsf-122",
+            "side": "right",
+            "point": {
+              "x": 679,
+              "y": 360
+            }
+          },
+          "target": {
+            "type": "block",
+            "id": "block-rsf-123",
+            "side": "left",
+            "point": {
+              "x": 903,
+              "y": 493
+            }
+          },
+          "role": "input",
+          "points": [
+            {
+              "x": 679,
+              "y": 360
+            },
+            {
+              "x": 890,
+              "y": 360
+            },
+            {
+              "x": 890,
+              "y": 493
+            },
+            {
+              "x": 903,
+              "y": 493
+            }
+          ],
+          "pinned": true,
+          "pathMode": "pinned",
+          "labelPos": {
+            "x": 799,
+            "y": 354
+          }
+        },
+        {
+          "id": "flow-example-diag-rsf-31-7",
+          "label": "Просмотренный фильм",
+          "source": {
+            "type": "block",
+            "id": "block-rsf-123",
+            "side": "right",
+            "point": {
+              "x": 1036,
+              "y": 493
+            }
+          },
+          "target": {
+            "type": "block",
+            "id": "block-rsf-124",
+            "side": "left",
+            "point": {
+              "x": 1261,
+              "y": 626
+            }
+          },
+          "role": "input",
+          "points": [
+            {
+              "x": 1036,
+              "y": 493
+            },
+            {
+              "x": 1248,
+              "y": 493
+            },
+            {
+              "x": 1248,
+              "y": 626
+            },
+            {
+              "x": 1261,
+              "y": 626
+            }
+          ],
+          "pinned": true,
+          "pathMode": "pinned",
+          "labelPos": {
+            "x": 1110,
+            "y": 487
+          }
+        },
+        {
+          "id": "flow-example-diag-rsf-31-8",
+          "label": "Билеты для входа",
+          "source": {
+            "type": "block",
+            "id": "block-rsf-121",
+            "side": "right",
+            "point": {
+              "x": 321,
+              "y": 243
+            }
+          },
+          "target": {
+            "type": "block",
+            "id": "block-rsf-122",
+            "side": "left",
+            "point": {
+              "x": 546,
+              "y": 376
+            }
+          },
+          "role": "input",
+          "points": [
+            {
+              "x": 321,
+              "y": 243
+            },
+            {
+              "x": 480,
+              "y": 243
+            },
+            {
+              "x": 480,
+              "y": 376
+            },
+            {
+              "x": 546,
+              "y": 376
+            }
+          ],
+          "pinned": true,
+          "pathMode": "pinned",
+          "labelPos": {
+            "x": 362,
+            "y": 237
+          }
+        }
+      ],
       "junctions": []
     }
   ],
