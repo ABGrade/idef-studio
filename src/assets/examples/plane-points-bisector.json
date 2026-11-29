@@ -1,7 +1,7 @@
 {
   "id": "proj-rsf-1795616071056",
   "name": "Из заданного количества точек на плоскости выбрать две различные точки, так чтобы количества точек, лежащих по разные стороны прямой, проходящей через эти точки, различались минимальным образом.",
-  "description": "Импортировано из Ramus (рк__2.rsf). Демонстрационные связи добавлены по описаниям функций.",
+  "description": "Импортировано из Ramus (рк__2.rsf)",
   "diagrams": [
     {
       "id": "diag-rsf-3",
@@ -12,7 +12,7 @@
         {
           "id": "block-rsf-4",
           "nodeNumber": 0,
-          "name": "Из заданного количества точек на плоскости выбрать две различные точки, так чтобы количества точек, лежащих по разные стороны прямой, проходящей через эти точки, различались минимальным образом.",
+          "name": "Из заданного количества точек на\nплоскости выбрать две различные точки,\nтак чтобы количества точек, лежащих по\nразные стороны прямой, проходящей\nчерез эти точки, различались\nминимальным образом.",
           "x": 625,
           "y": 310,
           "width": 333,
@@ -22,7 +22,7 @@
       ],
       "arrows": [
         {
-          "id": "flow-example-diag-rsf-3-1",
+          "id": "flow-rsf-3-1",
           "label": "Координаты точек",
           "source": {
             "type": "border",
@@ -52,92 +52,14 @@
               "y": 399
             }
           ],
-          "pinned": true,
-          "pathMode": "pinned",
           "labelPos": {
-            "x": 273,
+            "x": 271,
             "y": 391
           }
         },
         {
-          "id": "flow-example-diag-rsf-3-2",
-          "label": "Критерий минимальной разности",
-          "source": {
-            "type": "border",
-            "side": "top",
-            "point": {
-              "x": 792,
-              "y": 40
-            }
-          },
-          "target": {
-            "type": "block",
-            "id": "block-rsf-4",
-            "side": "top",
-            "point": {
-              "x": 792,
-              "y": 310
-            }
-          },
-          "role": "control",
-          "points": [
-            {
-              "x": 792,
-              "y": 40
-            },
-            {
-              "x": 792,
-              "y": 310
-            }
-          ],
-          "pinned": true,
-          "pathMode": "pinned",
-          "labelPos": {
-            "x": 586,
-            "y": 58
-          }
-        },
-        {
-          "id": "flow-example-diag-rsf-3-3",
-          "label": "Вычислительные ресурсы",
-          "source": {
-            "type": "border",
-            "side": "bottom",
-            "point": {
-              "x": 792,
-              "y": 865
-            }
-          },
-          "target": {
-            "type": "block",
-            "id": "block-rsf-4",
-            "side": "bottom",
-            "point": {
-              "x": 792,
-              "y": 488
-            }
-          },
-          "role": "mechanism",
-          "points": [
-            {
-              "x": 792,
-              "y": 865
-            },
-            {
-              "x": 792,
-              "y": 488
-            }
-          ],
-          "pinned": true,
-          "pathMode": "pinned",
-          "labelPos": {
-            "x": 633,
-            "y": 506
-          }
-        },
-        {
-          "id": "flow-example-diag-rsf-3-4",
-          "label": "Пара точек и минимальная разность",
+          "id": "flow-rsf-3-2",
+          "label": "Пара точек с минимальной разностью",
           "source": {
             "type": "block",
             "id": "block-rsf-4",
@@ -166,11 +88,45 @@
               "y": 399
             }
           ],
-          "pinned": true,
-          "pathMode": "pinned",
           "labelPos": {
-            "x": 969,
+            "x": 1152,
             "y": 391
+          }
+        },
+        {
+          "id": "flow-rsf-3-3",
+          "label": "Критерий минимума разности числа точек",
+          "source": {
+            "type": "border",
+            "side": "top",
+            "point": {
+              "x": 792,
+              "y": 40
+            }
+          },
+          "target": {
+            "type": "block",
+            "id": "block-rsf-4",
+            "side": "top",
+            "point": {
+              "x": 792,
+              "y": 310
+            }
+          },
+          "role": "control",
+          "points": [
+            {
+              "x": 792,
+              "y": 40
+            },
+            {
+              "x": 792,
+              "y": 310
+            }
+          ],
+          "labelPos": {
+            "x": 800,
+            "y": 180
           }
         }
       ],
@@ -185,27 +141,27 @@
         {
           "id": "block-rsf-19",
           "nodeNumber": 1,
-          "name": "Составление списка всевозможных комбинаций 2-х точек",
+          "name": "Составление списка\nвсевозможных\nкомбинаций 2-х\nточек",
           "x": 188,
           "y": 182,
-          "width": 163,
+          "width": 171,
           "height": 128,
           "decompDiagramId": null
         },
         {
           "id": "block-rsf-20",
           "nodeNumber": 2,
-          "name": "Вычисление разности кол-ва точек слева/справа от прямой",
+          "name": "Вычисление\nразности кол-ва\nточек слева/справа\nот прямой",
           "x": 543,
           "y": 317,
-          "width": 148,
+          "width": 164,
           "height": 121,
           "decompDiagramId": "diag-rsf-20"
         },
         {
           "id": "block-rsf-21",
           "nodeNumber": 3,
-          "name": "Запись результата в список \r\nточка1/точка2 : разность кол-ва точек,\r\nпереход к следующей паре, в случае её наличия",
+          "name": "Запись результата в список\nточка1/точка2 : разность кол-ва\nточек, переход к следующей\nпаре, в случае её наличия",
           "x": 906,
           "y": 445,
           "width": 259,
@@ -215,7 +171,7 @@
       ],
       "arrows": [
         {
-          "id": "flow-example-diag-rsf-4-1",
+          "id": "flow-rsf-4-1",
           "label": "Координаты точек",
           "source": {
             "type": "border",
@@ -245,92 +201,14 @@
               "y": 246
             }
           ],
-          "pinned": true,
-          "pathMode": "pinned",
           "labelPos": {
-            "x": 41,
+            "x": 52,
             "y": 238
           }
         },
         {
-          "id": "flow-example-diag-rsf-4-2",
-          "label": "Критерий минимальной разности",
-          "source": {
-            "type": "border",
-            "side": "top",
-            "point": {
-              "x": 617,
-              "y": 40
-            }
-          },
-          "target": {
-            "type": "block",
-            "id": "block-rsf-20",
-            "side": "top",
-            "point": {
-              "x": 617,
-              "y": 317
-            }
-          },
-          "role": "control",
-          "points": [
-            {
-              "x": 617,
-              "y": 40
-            },
-            {
-              "x": 617,
-              "y": 317
-            }
-          ],
-          "pinned": true,
-          "pathMode": "pinned",
-          "labelPos": {
-            "x": 411,
-            "y": 58
-          }
-        },
-        {
-          "id": "flow-example-diag-rsf-4-3",
-          "label": "Вычислительные ресурсы",
-          "source": {
-            "type": "border",
-            "side": "bottom",
-            "point": {
-              "x": 1036,
-              "y": 865
-            }
-          },
-          "target": {
-            "type": "block",
-            "id": "block-rsf-21",
-            "side": "bottom",
-            "point": {
-              "x": 1036,
-              "y": 594
-            }
-          },
-          "role": "mechanism",
-          "points": [
-            {
-              "x": 1036,
-              "y": 865
-            },
-            {
-              "x": 1036,
-              "y": 594
-            }
-          ],
-          "pinned": true,
-          "pathMode": "pinned",
-          "labelPos": {
-            "x": 877,
-            "y": 612
-          }
-        },
-        {
-          "id": "flow-example-diag-rsf-4-4",
-          "label": "Пара точек и минимальная разность",
+          "id": "flow-rsf-4-2",
+          "label": "Пара точек с минимальной разностью",
           "source": {
             "type": "block",
             "id": "block-rsf-21",
@@ -359,22 +237,20 @@
               "y": 520
             }
           ],
-          "pinned": true,
-          "pathMode": "pinned",
           "labelPos": {
-            "x": 1176,
+            "x": 1255,
             "y": 512
           }
         },
         {
-          "id": "flow-example-diag-rsf-4-5",
-          "label": "Перечень пар точек",
+          "id": "flow-rsf-4-3",
+          "label": "Пары точек и исходные координаты",
           "source": {
             "type": "block",
             "id": "block-rsf-19",
             "side": "right",
             "point": {
-              "x": 351,
+              "x": 359,
               "y": 246
             }
           },
@@ -390,15 +266,15 @@
           "role": "input",
           "points": [
             {
-              "x": 351,
+              "x": 359,
               "y": 246
             },
             {
-              "x": 530,
+              "x": 377,
               "y": 246
             },
             {
-              "x": 530,
+              "x": 377,
               "y": 378
             },
             {
@@ -406,22 +282,20 @@
               "y": 378
             }
           ],
-          "pinned": true,
-          "pathMode": "pinned",
           "labelPos": {
-            "x": 399,
-            "y": 240
+            "x": 308,
+            "y": 397
           }
         },
         {
-          "id": "flow-example-diag-rsf-4-6",
-          "label": "Разность для очередной пары",
+          "id": "flow-rsf-4-4",
+          "label": "Пара точек и разность",
           "source": {
             "type": "block",
             "id": "block-rsf-20",
             "side": "right",
             "point": {
-              "x": 691,
+              "x": 707,
               "y": 378
             }
           },
@@ -437,15 +311,15 @@
           "role": "input",
           "points": [
             {
-              "x": 691,
+              "x": 707,
               "y": 378
             },
             {
-              "x": 893,
+              "x": 725,
               "y": 378
             },
             {
-              "x": 893,
+              "x": 725,
               "y": 520
             },
             {
@@ -453,15 +327,146 @@
               "y": 520
             }
           ],
-          "pinned": true,
-          "pathMode": "pinned",
           "labelPos": {
-            "x": 700,
-            "y": 372
+            "x": 746,
+            "y": 512
           }
+        },
+        {
+          "id": "flow-rsf-4-5",
+          "label": "Критерий минимума разности числа точек",
+          "source": {
+            "type": "border",
+            "side": "top",
+            "point": {
+              "x": 238,
+              "y": 40
+            }
+          },
+          "target": {
+            "type": "block",
+            "id": "block-rsf-21",
+            "side": "top",
+            "point": {
+              "x": 1036,
+              "y": 445
+            }
+          },
+          "role": "control",
+          "points": [
+            {
+              "x": 238,
+              "y": 40
+            },
+            {
+              "x": 238,
+              "y": 68
+            },
+            {
+              "x": 1036,
+              "y": 68
+            },
+            {
+              "x": 1036,
+              "y": 445
+            }
+          ],
+          "labelPos": {
+            "x": 507,
+            "y": 60
+          }
+        },
+        {
+          "id": "flow-rsf-4-6",
+          "label": "",
+          "source": {
+            "type": "junction",
+            "id": "junction-flow-rsf-4-6",
+            "point": {
+              "x": 274,
+              "y": 68
+            }
+          },
+          "target": {
+            "type": "block",
+            "id": "block-rsf-19",
+            "side": "top",
+            "point": {
+              "x": 274,
+              "y": 182
+            }
+          },
+          "role": "control",
+          "points": [
+            {
+              "x": 274,
+              "y": 68
+            },
+            {
+              "x": 274,
+              "y": 182
+            }
+          ]
+        },
+        {
+          "id": "flow-rsf-4-7",
+          "label": "",
+          "source": {
+            "type": "junction",
+            "id": "junction-flow-rsf-4-7",
+            "point": {
+              "x": 625,
+              "y": 68
+            }
+          },
+          "target": {
+            "type": "block",
+            "id": "block-rsf-20",
+            "side": "top",
+            "point": {
+              "x": 625,
+              "y": 317
+            }
+          },
+          "role": "control",
+          "points": [
+            {
+              "x": 625,
+              "y": 68
+            },
+            {
+              "x": 625,
+              "y": 317
+            }
+          ]
         }
       ],
-      "junctions": []
+      "junctions": [
+        {
+          "id": "junction-flow-rsf-4-6",
+          "type": "branch",
+          "point": {
+            "x": 274,
+            "y": 68
+          },
+          "parentArrowId": "flow-rsf-4-5",
+          "childArrowIds": [
+            "flow-rsf-4-6"
+          ]
+        },
+        {
+          "id": "junction-flow-rsf-4-7",
+          "type": "branch",
+          "point": {
+            "x": 625,
+            "y": 68
+          },
+          "parentArrowId": "flow-rsf-4-5",
+          "childArrowIds": [
+            "flow-rsf-4-7"
+          ]
+        }
+      ]
     },
     {
       "id": "diag-rsf-20",
@@ -472,54 +477,54 @@
         {
           "id": "block-rsf-62",
           "nodeNumber": 1,
-          "name": "провести прямую через 2 точки",
+          "name": "провести\nпрямую через\n2 точки",
           "x": 188,
           "y": 182,
           "width": 133,
-          "height": 90,
+          "height": 92,
           "decompDiagramId": null
         },
         {
           "id": "block-rsf-63",
           "nodeNumber": 2,
-          "name": "Посчитать кол-во точек слева",
+          "name": "Посчитать\nкол-во точек\nслева",
           "x": 546,
           "y": 315,
           "width": 133,
-          "height": 90,
+          "height": 92,
           "decompDiagramId": null
         },
         {
           "id": "block-rsf-64",
           "nodeNumber": 3,
-          "name": "Посчитать кол-во точек справа",
+          "name": "Посчитать\nкол-во точек\nсправа",
           "x": 903,
           "y": 448,
           "width": 133,
-          "height": 90,
+          "height": 92,
           "decompDiagramId": null
         },
         {
           "id": "block-rsf-65",
           "nodeNumber": 4,
-          "name": "Вычислить модуль разности",
+          "name": "Вычислить\nмодуль\nразности",
           "x": 1261,
           "y": 581,
           "width": 133,
-          "height": 90,
+          "height": 92,
           "decompDiagramId": null
         }
       ],
       "arrows": [
         {
-          "id": "flow-example-diag-rsf-20-1",
-          "label": "Перечень пар точек",
+          "id": "flow-rsf-20-1",
+          "label": "Пары точек и исходные\nкоординаты",
           "source": {
             "type": "border",
             "side": "left",
             "point": {
               "x": 30,
-              "y": 227
+              "y": 228
             }
           },
           "target": {
@@ -528,113 +533,35 @@
             "side": "left",
             "point": {
               "x": 188,
-              "y": 227
+              "y": 228
             }
           },
           "role": "input",
           "points": [
             {
               "x": 30,
-              "y": 227
+              "y": 228
             },
             {
               "x": 188,
-              "y": 227
+              "y": 228
             }
           ],
-          "pinned": true,
-          "pathMode": "pinned",
           "labelPos": {
-            "x": 41,
-            "y": 219
+            "x": 36,
+            "y": 205
           }
         },
         {
-          "id": "flow-example-diag-rsf-20-2",
-          "label": "Правило определения стороны от прямой",
-          "source": {
-            "type": "border",
-            "side": "top",
-            "point": {
-              "x": 613,
-              "y": 40
-            }
-          },
-          "target": {
-            "type": "block",
-            "id": "block-rsf-63",
-            "side": "top",
-            "point": {
-              "x": 613,
-              "y": 315
-            }
-          },
-          "role": "control",
-          "points": [
-            {
-              "x": 613,
-              "y": 40
-            },
-            {
-              "x": 613,
-              "y": 315
-            }
-          ],
-          "pinned": true,
-          "pathMode": "pinned",
-          "labelPos": {
-            "x": 352,
-            "y": 58
-          }
-        },
-        {
-          "id": "flow-example-diag-rsf-20-3",
-          "label": "Вычислительные ресурсы",
-          "source": {
-            "type": "border",
-            "side": "bottom",
-            "point": {
-              "x": 1328,
-              "y": 865
-            }
-          },
-          "target": {
-            "type": "block",
-            "id": "block-rsf-65",
-            "side": "bottom",
-            "point": {
-              "x": 1328,
-              "y": 671
-            }
-          },
-          "role": "mechanism",
-          "points": [
-            {
-              "x": 1328,
-              "y": 865
-            },
-            {
-              "x": 1328,
-              "y": 671
-            }
-          ],
-          "pinned": true,
-          "pathMode": "pinned",
-          "labelPos": {
-            "x": 1169,
-            "y": 689
-          }
-        },
-        {
-          "id": "flow-example-diag-rsf-20-4",
-          "label": "Разность для очередной пары",
+          "id": "flow-rsf-20-2",
+          "label": "Пара точек и разность",
           "source": {
             "type": "block",
             "id": "block-rsf-65",
             "side": "right",
             "point": {
               "x": 1394,
-              "y": 626
+              "y": 627
             }
           },
           "target": {
@@ -642,131 +569,157 @@
             "side": "right",
             "point": {
               "x": 1580,
-              "y": 626
+              "y": 627
             }
           },
           "role": "output",
           "points": [
             {
               "x": 1394,
-              "y": 626
+              "y": 627
             },
             {
               "x": 1580,
-              "y": 626
+              "y": 627
             }
           ],
-          "pinned": true,
-          "pathMode": "pinned",
           "labelPos": {
-            "x": 1386,
-            "y": 618
+            "x": 1417,
+            "y": 619
           }
         },
         {
-          "id": "flow-example-diag-rsf-20-5",
-          "label": "Прямая через пару точек",
+          "id": "flow-rsf-20-3",
+          "label": "Прямая и координаты точек",
           "source": {
             "type": "block",
             "id": "block-rsf-62",
             "side": "right",
             "point": {
               "x": 321,
-              "y": 227
+              "y": 228
             }
           },
           "target": {
             "type": "block",
-            "id": "block-rsf-63",
+            "id": "block-rsf-64",
             "side": "left",
             "point": {
-              "x": 546,
-              "y": 360
+              "x": 903,
+              "y": 494
             }
           },
           "role": "input",
           "points": [
             {
               "x": 321,
-              "y": 227
+              "y": 228
             },
             {
-              "x": 533,
-              "y": 227
+              "x": 339,
+              "y": 228
             },
             {
-              "x": 533,
-              "y": 360
+              "x": 339,
+              "y": 494
             },
             {
-              "x": 546,
-              "y": 360
+              "x": 903,
+              "y": 494
             }
           ],
-          "pinned": true,
-          "pathMode": "pinned",
           "labelPos": {
-            "x": 368,
-            "y": 221
+            "x": 535,
+            "y": 486
           }
         },
         {
-          "id": "flow-example-diag-rsf-20-6",
-          "label": "Количество точек слева",
+          "id": "flow-rsf-20-4",
+          "label": "",
+          "source": {
+            "type": "junction",
+            "id": "junction-flow-rsf-20-4",
+            "point": {
+              "x": 339,
+              "y": 361
+            }
+          },
+          "target": {
+            "type": "block",
+            "id": "block-rsf-63",
+            "side": "left",
+            "point": {
+              "x": 546,
+              "y": 361
+            }
+          },
+          "role": "input",
+          "points": [
+            {
+              "x": 339,
+              "y": 361
+            },
+            {
+              "x": 546,
+              "y": 361
+            }
+          ]
+        },
+        {
+          "id": "flow-rsf-20-5",
+          "label": "Число точек слева",
           "source": {
             "type": "block",
             "id": "block-rsf-63",
             "side": "right",
             "point": {
               "x": 679,
-              "y": 360
+              "y": 361
             }
           },
           "target": {
             "type": "block",
-            "id": "block-rsf-64",
+            "id": "block-rsf-65",
             "side": "left",
             "point": {
-              "x": 903,
-              "y": 509
+              "x": 1261,
+              "y": 612
             }
           },
           "role": "input",
           "points": [
             {
               "x": 679,
-              "y": 360
+              "y": 361
             },
             {
-              "x": 890,
-              "y": 360
+              "x": 1243,
+              "y": 361
             },
             {
-              "x": 890,
-              "y": 509
+              "x": 1243,
+              "y": 612
             },
             {
-              "x": 903,
-              "y": 509
+              "x": 1261,
+              "y": 612
             }
           ],
-          "pinned": true,
-          "pathMode": "pinned",
           "labelPos": {
-            "x": 731,
-            "y": 354
+            "x": 761,
+            "y": 353
           }
         },
         {
-          "id": "flow-example-diag-rsf-20-7",
-          "label": "Количество точек с обеих сторон",
+          "id": "flow-rsf-20-6",
+          "label": "Число точек справа",
           "source": {
             "type": "block",
             "id": "block-rsf-64",
             "side": "right",
             "point": {
               "x": 1036,
-              "y": 493
+              "y": 494
             }
           },
           "target": {
@@ -782,14 +735,14 @@
           "points": [
             {
               "x": 1036,
-              "y": 493
+              "y": 494
             },
             {
-              "x": 1248,
-              "y": 493
+              "x": 1054,
+              "y": 494
             },
             {
-              "x": 1248,
+              "x": 1054,
               "y": 642
             },
             {
@@ -797,109 +750,202 @@
               "y": 642
             }
           ],
-          "pinned": true,
-          "pathMode": "pinned",
           "labelPos": {
-            "x": 1047,
-            "y": 485
+            "x": 1096,
+            "y": 634
           }
         },
         {
-          "id": "flow-example-diag-rsf-20-8",
-          "label": "Прямая для подсчёта точек справа",
+          "id": "flow-rsf-20-7",
+          "label": "Критерий минимума разности числа точек",
           "source": {
-            "type": "block",
-            "id": "block-rsf-62",
-            "side": "right",
+            "type": "border",
+            "side": "top",
             "point": {
-              "x": 321,
-              "y": 243
-            }
-          },
-          "target": {
-            "type": "block",
-            "id": "block-rsf-64",
-            "side": "left",
-            "point": {
-              "x": 903,
-              "y": 493
-            }
-          },
-          "role": "input",
-          "points": [
-            {
-              "x": 321,
-              "y": 243
-            },
-            {
-              "x": 480,
-              "y": 243
-            },
-            {
-              "x": 480,
-              "y": 493
-            },
-            {
-              "x": 903,
-              "y": 493
-            }
-          ],
-          "pinned": true,
-          "pathMode": "pinned",
-          "labelPos": {
-            "x": 491,
-            "y": 485
-          }
-        },
-        {
-          "id": "flow-example-diag-rsf-20-9",
-          "label": "Количество точек слева",
-          "source": {
-            "type": "block",
-            "id": "block-rsf-63",
-            "side": "right",
-            "point": {
-              "x": 679,
-              "y": 376
+              "x": 219,
+              "y": 40
             }
           },
           "target": {
             "type": "block",
             "id": "block-rsf-65",
-            "side": "left",
+            "side": "top",
             "point": {
-              "x": 1261,
-              "y": 626
+              "x": 1328,
+              "y": 581
             }
           },
-          "role": "input",
+          "role": "control",
           "points": [
             {
-              "x": 679,
-              "y": 376
+              "x": 219,
+              "y": 40
             },
             {
-              "x": 840,
-              "y": 376
+              "x": 219,
+              "y": 68
             },
             {
-              "x": 840,
-              "y": 626
+              "x": 1328,
+              "y": 68
             },
             {
-              "x": 1261,
-              "y": 626
+              "x": 1328,
+              "y": 581
             }
           ],
-          "pinned": true,
-          "pathMode": "pinned",
           "labelPos": {
-            "x": 851,
-            "y": 618
+            "x": 644,
+            "y": 60
           }
+        },
+        {
+          "id": "flow-rsf-20-8",
+          "label": "",
+          "source": {
+            "type": "junction",
+            "id": "junction-flow-rsf-20-8",
+            "point": {
+              "x": 254,
+              "y": 68
+            }
+          },
+          "target": {
+            "type": "block",
+            "id": "block-rsf-62",
+            "side": "top",
+            "point": {
+              "x": 254,
+              "y": 182
+            }
+          },
+          "role": "control",
+          "points": [
+            {
+              "x": 254,
+              "y": 68
+            },
+            {
+              "x": 254,
+              "y": 182
+            }
+          ]
+        },
+        {
+          "id": "flow-rsf-20-9",
+          "label": "",
+          "source": {
+            "type": "junction",
+            "id": "junction-flow-rsf-20-9",
+            "point": {
+              "x": 612,
+              "y": 68
+            }
+          },
+          "target": {
+            "type": "block",
+            "id": "block-rsf-63",
+            "side": "top",
+            "point": {
+              "x": 612,
+              "y": 315
+            }
+          },
+          "role": "control",
+          "points": [
+            {
+              "x": 612,
+              "y": 68
+            },
+            {
+              "x": 612,
+              "y": 315
+            }
+          ]
+        },
+        {
+          "id": "flow-rsf-20-10",
+          "label": "",
+          "source": {
+            "type": "junction",
+            "id": "junction-flow-rsf-20-10",
+            "point": {
+              "x": 970,
+              "y": 68
+            }
+          },
+          "target": {
+            "type": "block",
+            "id": "block-rsf-64",
+            "side": "top",
+            "point": {
+              "x": 970,
+              "y": 448
+            }
+          },
+          "role": "control",
+          "points": [
+            {
+              "x": 970,
+              "y": 68
+            },
+            {
+              "x": 970,
+              "y": 448
+            }
+          ]
         }
       ],
-      "junctions": []
+      "junctions": [
+        {
+          "id": "junction-flow-rsf-20-4",
+          "type": "branch",
+          "point": {
+            "x": 339,
+            "y": 361
+          },
+          "parentArrowId": "flow-rsf-20-3",
+          "childArrowIds": [
+            "flow-rsf-20-4"
+          ]
+        },
+        {
+          "id": "junction-flow-rsf-20-8",
+          "type": "branch",
+          "point": {
+            "x": 254,
+            "y": 68
+          },
+          "parentArrowId": "flow-rsf-20-7",
+          "childArrowIds": [
+            "flow-rsf-20-8"
+          ]
+        },
+        {
+          "id": "junction-flow-rsf-20-9",
+          "type": "branch",
+          "point": {
+            "x": 612,
+            "y": 68
+          },
+          "parentArrowId": "flow-rsf-20-7",
+          "childArrowIds": [
+            "flow-rsf-20-9"
+          ]
+        },
+        {
+          "id": "junction-flow-rsf-20-10",
+          "type": "branch",
+          "point": {
+            "x": 970,
+            "y": 68
+          },
+          "parentArrowId": "flow-rsf-20-7",
+          "childArrowIds": [
+            "flow-rsf-20-10"
+          ]
+        }
+      ]
     }
   ],
   "activeDiagramId": "diag-rsf-3"

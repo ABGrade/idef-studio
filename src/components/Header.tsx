@@ -197,7 +197,7 @@ export const Header: React.FC<HeaderProps> = ({
             }
             fileInputRef.current?.click();
           }}
-          title="Открыть проект IDEF0 Studio или Ramus (.rsf)"
+          title="Открыть проект IDEF0 Studio или Ramus"
           data-testid="btn-open"
         >
           <FolderOpen size={16} />

@@ -12,7 +12,7 @@
         {
           "id": "block-rsf-5",
           "nodeNumber": 0,
-          "name": "Автоматическое составление расписания на основе загрузки аудиторий",
+          "name": "Автоматическое составление\nрасписания на основе загрузки\nаудиторий",
           "x": 639,
           "y": 360,
           "width": 255,
@@ -29,7 +29,7 @@
             "side": "left",
             "point": {
               "x": 30,
-              "y": 427
+              "y": 426
             }
           },
           "target": {
@@ -38,26 +38,25 @@
             "side": "left",
             "point": {
               "x": 639,
-              "y": 427
+              "y": 426
             }
           },
           "role": "input",
           "points": [
             {
               "x": 30,
-              "y": 427
+              "y": 426
             },
             {
               "x": 639,
-              "y": 427
+              "y": 426
             }
           ],
           "labelPos": {
-            "x": 41,
-            "y": 419
+            "x": 204,
+            "y": 418
           },
-          "pinned": true,
-          "pathMode": "pinned"
+          "pinned": false
         },
         {
           "id": "flow-rsf-9",
@@ -66,7 +65,7 @@
             "type": "border",
             "side": "top",
             "point": {
-              "x": 767,
+              "x": 766,
               "y": 40
             }
           },
@@ -75,36 +74,35 @@
             "id": "block-rsf-5",
             "side": "top",
             "point": {
-              "x": 767,
+              "x": 766,
               "y": 360
             }
           },
           "role": "control",
           "points": [
             {
-              "x": 767,
+              "x": 766,
               "y": 40
             },
             {
-              "x": 767,
+              "x": 766,
               "y": 360
             }
           ],
           "labelPos": {
-            "x": 767,
-            "y": 344
+            "x": 774,
+            "y": 204
           },
-          "pinned": true,
-          "pathMode": "pinned"
+          "pinned": false
         },
         {
           "id": "flow-rsf-11",
-          "label": "Алгоритмы анализа плотности\nзаполнения аудиторий.",
+          "label": "Алгоритмы анализа плотности заполнения аудиторий.",
           "source": {
             "type": "border",
             "side": "bottom",
             "point": {
-              "x": 767,
+              "x": 766,
               "y": 865
             }
           },
@@ -113,27 +111,26 @@
             "id": "block-rsf-5",
             "side": "bottom",
             "point": {
-              "x": 767,
+              "x": 766,
               "y": 493
             }
           },
           "role": "mechanism",
           "points": [
             {
-              "x": 767,
+              "x": 766,
               "y": 865
             },
             {
-              "x": 767,
+              "x": 766,
               "y": 493
             }
           ],
           "labelPos": {
-            "x": 574,
-            "y": 511
+            "x": 774,
+            "y": 684
           },
-          "pinned": true,
-          "pathMode": "pinned"
+          "pinned": false
         },
         {
           "id": "flow-rsf-13",
@@ -144,7 +141,7 @@
             "side": "right",
             "point": {
               "x": 894,
-              "y": 427
+              "y": 426
             }
           },
           "target": {
@@ -152,26 +149,25 @@
             "side": "right",
             "point": {
               "x": 1580,
-              "y": 427
+              "y": 426
             }
           },
           "role": "output",
           "points": [
             {
               "x": 894,
-              "y": 427
+              "y": 426
             },
             {
               "x": 1580,
-              "y": 427
+              "y": 426
             }
           ],
           "labelPos": {
-            "x": 905,
-            "y": 419
+            "x": 1139,
+            "y": 418
           },
-          "pinned": true,
-          "pathMode": "pinned"
+          "pinned": false
         }
       ],
       "junctions": []
@@ -185,7 +181,7 @@
         {
           "id": "block-rsf-18",
           "nodeNumber": 1,
-          "name": "Захват видео с камер.",
+          "name": "Захват видео с\nкамер.",
           "x": 188,
           "y": 182,
           "width": 133,
@@ -195,48 +191,48 @@
         {
           "id": "block-rsf-19",
           "nodeNumber": 2,
-          "name": "Обнаружение людей в аудиториях.",
+          "name": "Обнаружение\nлюдей в\nаудиториях.",
           "x": 456,
           "y": 290,
           "width": 133,
-          "height": 90,
+          "height": 92,
           "decompDiagramId": null
         },
         {
           "id": "block-rsf-20",
           "nodeNumber": 3,
-          "name": "Сравнение с текущим расписанием.",
+          "name": "Сравнение с\nтекущим\nрасписанием.",
           "x": 723,
           "y": 397,
           "width": 133,
-          "height": 91,
+          "height": 92,
           "decompDiagramId": null
         },
         {
           "id": "block-rsf-21",
           "nodeNumber": 4,
-          "name": "Оптимизация загрузки аудиторий.",
+          "name": "Оптимизация\nзагрузки\nаудиторий.",
           "x": 993,
           "y": 505,
           "width": 133,
-          "height": 90,
+          "height": 92,
           "decompDiagramId": null
         },
         {
           "id": "block-rsf-22",
           "nodeNumber": 5,
-          "name": "Генерация нового расписания.",
+          "name": "Генерация\nнового\nрасписания.",
           "x": 1261,
           "y": 612,
           "width": 133,
-          "height": 90,
+          "height": 92,
           "decompDiagramId": null
         }
       ],
       "arrows": [
         {
           "id": "flow-rsf-6",
-          "label": "Видео с камер наблюдения в аудиториях.",
+          "label": "Видео с камер\nнаблюдения в\nаудиториях.",
           "source": {
             "type": "border",
             "side": "left",
@@ -266,11 +262,10 @@
             }
           ],
           "labelPos": {
-            "x": 41,
-            "y": 219
+            "x": 63,
+            "y": 189
           },
-          "pinned": true,
-          "pathMode": "pinned"
+          "pinned": false
         },
         {
           "id": "flow-rsf-8",
@@ -279,7 +274,7 @@
             "type": "border",
             "side": "top",
             "point": {
-              "x": 1328,
+              "x": 219,
               "y": 40
             }
           },
@@ -295,8 +290,16 @@
           "role": "control",
           "points": [
             {
-              "x": 1328,
+              "x": 219,
               "y": 40
+            },
+            {
+              "x": 219,
+              "y": 68
+            },
+            {
+              "x": 1328,
+              "y": 68
             },
             {
               "x": 1328,
@@ -304,139 +307,20 @@
             }
           ],
           "labelPos": {
-            "x": 1328,
-            "y": 49
+            "x": 666,
+            "y": 60
           },
-          "pinned": true,
-          "pathMode": "pinned"
+          "pinned": false
         },
         {
           "id": "flow-rsf-10",
-          "label": "Алгоритмы анализа плотности\nзаполнения аудиторий.",
+          "label": "Алгоритмы анализа плотности заполнения аудиторий.",
           "source": {
             "type": "border",
             "side": "bottom",
             "point": {
-              "x": 523,
+              "x": 487,
               "y": 865
-            }
-          },
-          "target": {
-            "type": "block",
-            "id": "block-rsf-19",
-            "side": "bottom",
-            "point": {
-              "x": 523,
-              "y": 380
-            }
-          },
-          "role": "mechanism",
-          "points": [
-            {
-              "x": 523,
-              "y": 865
-            },
-            {
-              "x": 523,
-              "y": 380
-            }
-          ],
-          "labelPos": {
-            "x": 330,
-            "y": 398
-          },
-          "pinned": true,
-          "pathMode": "pinned"
-        },
-        {
-          "id": "flow-rsf-12",
-          "label": "Оптимизированное расписание.",
-          "source": {
-            "type": "block",
-            "id": "block-rsf-22",
-            "side": "right",
-            "point": {
-              "x": 1394,
-              "y": 657
-            }
-          },
-          "target": {
-            "type": "border",
-            "side": "right",
-            "point": {
-              "x": 1580,
-              "y": 657
-            }
-          },
-          "role": "output",
-          "points": [
-            {
-              "x": 1394,
-              "y": 657
-            },
-            {
-              "x": 1580,
-              "y": 657
-            }
-          ],
-          "labelPos": {
-            "x": 1379,
-            "y": 437
-          },
-          "pinned": true,
-          "pathMode": "pinned"
-        },
-        {
-          "id": "flow-rsf-28",
-          "label": "Алгоритмы анализа плотности\nзаполнения аудиторий.",
-          "source": {
-            "type": "junction",
-            "id": "junction-example-diag-rsf-5-1",
-            "point": {
-              "x": 523,
-              "y": 680
-            }
-          },
-          "target": {
-            "type": "block",
-            "id": "block-rsf-20",
-            "side": "bottom",
-            "point": {
-              "x": 790,
-              "y": 488
-            }
-          },
-          "role": "mechanism",
-          "points": [
-            {
-              "x": 523,
-              "y": 680
-            },
-            {
-              "x": 790,
-              "y": 680
-            },
-            {
-              "x": 790,
-              "y": 488
-            }
-          ],
-          "labelPos": {
-            "x": 534,
-            "y": 696
-          },
-          "pinned": true,
-          "pathMode": "pinned"
-        },
-        {
-          "id": "flow-rsf-31",
-          "label": "Алгоритмы анализа плотности\nзаполнения аудиторий.",
-          "source": {
-            "type": "junction",
-            "id": "junction-example-diag-rsf-5-2",
-            "point": {
-              "x": 523,
-              "y": 661
             }
           },
           "target": {
@@ -445,30 +329,136 @@
             "side": "bottom",
             "point": {
               "x": 1060,
-              "y": 595
+              "y": 597
             }
           },
           "role": "mechanism",
           "points": [
             {
-              "x": 523,
-              "y": 661
+              "x": 487,
+              "y": 865
+            },
+            {
+              "x": 487,
+              "y": 837
             },
             {
               "x": 1060,
-              "y": 661
+              "y": 837
             },
             {
               "x": 1060,
-              "y": 595
+              "y": 597
             }
           ],
           "labelPos": {
-            "x": 534,
-            "y": 638
+            "x": 606,
+            "y": 856
           },
-          "pinned": true,
-          "pathMode": "pinned"
+          "pinned": false
+        },
+        {
+          "id": "flow-rsf-12",
+          "label": "Оптимизированное\nрасписание.",
+          "source": {
+            "type": "block",
+            "id": "block-rsf-22",
+            "side": "right",
+            "point": {
+              "x": 1394,
+              "y": 658
+            }
+          },
+          "target": {
+            "type": "border",
+            "side": "right",
+            "point": {
+              "x": 1580,
+              "y": 658
+            }
+          },
+          "role": "output",
+          "points": [
+            {
+              "x": 1394,
+              "y": 658
+            },
+            {
+              "x": 1580,
+              "y": 658
+            }
+          ],
+          "labelPos": {
+            "x": 1428,
+            "y": 635
+          },
+          "pinned": false
+        },
+        {
+          "id": "flow-rsf-26",
+          "label": "",
+          "source": {
+            "type": "junction",
+            "id": "junction-flow-rsf-26",
+            "point": {
+              "x": 522,
+              "y": 837
+            }
+          },
+          "target": {
+            "type": "block",
+            "id": "block-rsf-19",
+            "side": "bottom",
+            "point": {
+              "x": 522,
+              "y": 382
+            }
+          },
+          "role": "mechanism",
+          "points": [
+            {
+              "x": 522,
+              "y": 837
+            },
+            {
+              "x": 522,
+              "y": 382
+            }
+          ],
+          "pinned": false
+        },
+        {
+          "id": "flow-rsf-28",
+          "label": "",
+          "source": {
+            "type": "junction",
+            "id": "junction-flow-rsf-28",
+            "point": {
+              "x": 790,
+              "y": 837
+            }
+          },
+          "target": {
+            "type": "block",
+            "id": "block-rsf-20",
+            "side": "bottom",
+            "point": {
+              "x": 790,
+              "y": 489
+            }
+          },
+          "role": "mechanism",
+          "points": [
+            {
+              "x": 790,
+              "y": 837
+            },
+            {
+              "x": 790,
+              "y": 489
+            }
+          ],
+          "pinned": false
         },
         {
           "id": "flow-rsf-34",
@@ -488,7 +478,7 @@
             "side": "left",
             "point": {
               "x": 456,
-              "y": 335
+              "y": 336
             }
           },
           "role": "input",
@@ -498,35 +488,34 @@
               "y": 227
             },
             {
-              "x": 443,
+              "x": 339,
               "y": 227
             },
             {
-              "x": 443,
-              "y": 335
+              "x": 339,
+              "y": 336
             },
             {
               "x": 456,
-              "y": 335
+              "y": 336
             }
           ],
           "labelPos": {
-            "x": 359,
-            "y": 221
+            "x": 358,
+            "y": 328
           },
-          "pinned": true,
-          "pathMode": "pinned"
+          "pinned": false
         },
         {
           "id": "flow-rsf-37",
-          "label": "информация о количестве людей в\nаудиториях",
+          "label": "информация о количестве\nлюдей в аудиториях",
           "source": {
             "type": "block",
             "id": "block-rsf-19",
             "side": "right",
             "point": {
               "x": 589,
-              "y": 335
+              "y": 336
             }
           },
           "target": {
@@ -542,14 +531,14 @@
           "points": [
             {
               "x": 589,
-              "y": 335
+              "y": 336
             },
             {
-              "x": 710,
-              "y": 335
+              "x": 607,
+              "y": 336
             },
             {
-              "x": 710,
+              "x": 607,
               "y": 443
             },
             {
@@ -558,11 +547,10 @@
             }
           ],
           "labelPos": {
-            "x": 600,
-            "y": 312
+            "x": 554,
+            "y": 462
           },
-          "pinned": true,
-          "pathMode": "pinned"
+          "pinned": false
         },
         {
           "id": "flow-rsf-40",
@@ -582,7 +570,7 @@
             "side": "left",
             "point": {
               "x": 993,
-              "y": 550
+              "y": 551
             }
           },
           "role": "input",
@@ -592,35 +580,34 @@
               "y": 443
             },
             {
-              "x": 980,
+              "x": 874,
               "y": 443
             },
             {
-              "x": 980,
-              "y": 550
+              "x": 874,
+              "y": 551
             },
             {
               "x": 993,
-              "y": 550
+              "y": 551
             }
           ],
           "labelPos": {
-            "x": 867,
-            "y": 435
+            "x": 834,
+            "y": 570
           },
-          "pinned": true,
-          "pathMode": "pinned"
+          "pinned": false
         },
         {
           "id": "flow-rsf-43",
-          "label": "проанализированная информация",
+          "label": "проанализированная\nинформация",
           "source": {
             "type": "block",
             "id": "block-rsf-21",
             "side": "right",
             "point": {
               "x": 1126,
-              "y": 550
+              "y": 551
             }
           },
           "target": {
@@ -629,60 +616,239 @@
             "side": "left",
             "point": {
               "x": 1261,
-              "y": 657
+              "y": 658
             }
           },
           "role": "input",
           "points": [
             {
               "x": 1126,
-              "y": 550
+              "y": 551
             },
             {
-              "x": 1248,
-              "y": 550
+              "x": 1144,
+              "y": 551
             },
             {
-              "x": 1248,
-              "y": 657
+              "x": 1144,
+              "y": 658
             },
             {
               "x": 1261,
-              "y": 657
+              "y": 658
             }
           ],
           "labelPos": {
-            "x": 1042,
-            "y": 671
+            "x": 1109,
+            "y": 677
           },
-          "pinned": true,
-          "pathMode": "pinned"
+          "pinned": false
+        },
+        {
+          "id": "flow-rsf-5-11",
+          "label": "",
+          "source": {
+            "type": "junction",
+            "id": "junction-flow-rsf-5-11",
+            "point": {
+              "x": 254,
+              "y": 68
+            }
+          },
+          "target": {
+            "type": "block",
+            "id": "block-rsf-18",
+            "side": "top",
+            "point": {
+              "x": 254,
+              "y": 182
+            }
+          },
+          "role": "control",
+          "points": [
+            {
+              "x": 254,
+              "y": 68
+            },
+            {
+              "x": 254,
+              "y": 182
+            }
+          ]
+        },
+        {
+          "id": "flow-rsf-5-12",
+          "label": "",
+          "source": {
+            "type": "junction",
+            "id": "junction-flow-rsf-5-12",
+            "point": {
+              "x": 522,
+              "y": 68
+            }
+          },
+          "target": {
+            "type": "block",
+            "id": "block-rsf-19",
+            "side": "top",
+            "point": {
+              "x": 522,
+              "y": 290
+            }
+          },
+          "role": "control",
+          "points": [
+            {
+              "x": 522,
+              "y": 68
+            },
+            {
+              "x": 522,
+              "y": 290
+            }
+          ]
+        },
+        {
+          "id": "flow-rsf-5-13",
+          "label": "",
+          "source": {
+            "type": "junction",
+            "id": "junction-flow-rsf-5-13",
+            "point": {
+              "x": 790,
+              "y": 68
+            }
+          },
+          "target": {
+            "type": "block",
+            "id": "block-rsf-20",
+            "side": "top",
+            "point": {
+              "x": 790,
+              "y": 397
+            }
+          },
+          "role": "control",
+          "points": [
+            {
+              "x": 790,
+              "y": 68
+            },
+            {
+              "x": 790,
+              "y": 397
+            }
+          ]
+        },
+        {
+          "id": "flow-rsf-5-14",
+          "label": "",
+          "source": {
+            "type": "junction",
+            "id": "junction-flow-rsf-5-14",
+            "point": {
+              "x": 1328,
+              "y": 482
+            }
+          },
+          "target": {
+            "type": "block",
+            "id": "block-rsf-21",
+            "side": "top",
+            "point": {
+              "x": 1060,
+              "y": 505
+            }
+          },
+          "role": "control",
+          "points": [
+            {
+              "x": 1328,
+              "y": 482
+            },
+            {
+              "x": 1060,
+              "y": 482
+            },
+            {
+              "x": 1060,
+              "y": 505
+            }
+          ]
         }
       ],
       "junctions": [
         {
-          "id": "junction-example-diag-rsf-5-1",
+          "id": "junction-flow-rsf-28",
           "type": "branch",
+          "point": {
+            "x": 790,
+            "y": 837
+          },
           "parentArrowId": "flow-rsf-10",
           "childArrowIds": [
             "flow-rsf-28"
-          ],
-          "point": {
-            "x": 523,
-            "y": 680
-          }
+          ]
         },
         {
-          "id": "junction-example-diag-rsf-5-2",
+          "id": "junction-flow-rsf-26",
           "type": "branch",
+          "point": {
+            "x": 522,
+            "y": 837
+          },
           "parentArrowId": "flow-rsf-10",
           "childArrowIds": [
-            "flow-rsf-31"
-          ],
+            "flow-rsf-26"
+          ]
+        },
+        {
+          "id": "junction-flow-rsf-5-11",
+          "type": "branch",
           "point": {
-            "x": 523,
-            "y": 661
-          }
+            "x": 254,
+            "y": 68
+          },
+          "parentArrowId": "flow-rsf-8",
+          "childArrowIds": [
+            "flow-rsf-5-11"
+          ]
+        },
+        {
+          "id": "junction-flow-rsf-5-12",
+          "type": "branch",
+          "point": {
+            "x": 522,
+            "y": 68
+          },
+          "parentArrowId": "flow-rsf-8",
+          "childArrowIds": [
+            "flow-rsf-5-12"
+          ]
+        },
+        {
+          "id": "junction-flow-rsf-5-13",
+          "type": "branch",
+          "point": {
+            "x": 790,
+            "y": 68
+          },
+          "parentArrowId": "flow-rsf-8",
+          "childArrowIds": [
+            "flow-rsf-5-13"
+          ]
+        },
+        {
+          "id": "junction-flow-rsf-5-14",
+          "type": "branch",
+          "point": {
+            "x": 1328,
+            "y": 482
+          },
+          "parentArrowId": "flow-rsf-8",
+          "childArrowIds": [
+            "flow-rsf-5-14"
+          ]
         }
       ]
     }

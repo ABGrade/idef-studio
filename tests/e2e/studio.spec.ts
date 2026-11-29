@@ -18,15 +18,15 @@ test.describe('IDEF0 Studio Core UI & E2E Flow', () => {
   });
 
   test('can load example model and navigate diagrams', async ({ page }) => {
-    await page.getByTestId('btn-example').click();
+    await page.getByTestId('btn-examples-menu').click();
     await page.getByTestId('example-item-ramus-rk21').click();
     const canvas = page.getByTestId('idef0-svg-canvas');
     await expect(canvas.locator('.block-rect')).toHaveCount(1);
-    await expect(canvas.locator('.flow-line')).toHaveCount(4);
+    await expect(canvas.locator('.flow-line')).toHaveCount(3);
 
     await page.getByTestId('tree-node-A1').click();
     await expect(canvas.locator('.block-rect')).toHaveCount(4);
-    await expect(canvas.locator('.flow-line')).toHaveCount(8);
+    await expect(canvas.locator('.flow-line')).toHaveCount(10);
     const lengths = await canvas.locator('.flow-line').evaluateAll(paths =>
       paths.map(path => (path as SVGPathElement).getTotalLength()));
     expect(lengths.every(length => length > 0)).toBe(true);
